@@ -1,0 +1,15 @@
+include README.md
+include LICENSE
+include pyproject.toml
+include MANIFEST.in
+
+recursive-include cost *.py
+recursive-include tests *.py
+recursive-include examples *.py
+
+exclude cost_redesigned.py
+exclude advanced_operations.py
+
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .DS_Store
